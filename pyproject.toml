@@ -1,0 +1,34 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "steamrecs"
+version = "0.1.0"
+description = "PostgreSQL-backed Steam friend-network crawler and recommender."
+requires-python = ">=3.11"
+dependencies = [
+    "python-dotenv==1.2.1",
+    "requests==2.32.4",
+    "psycopg[binary]==3.2.13",
+    "numpy==2.1.3",
+    "scipy==1.13.1",
+    "pandas==2.2.3",
+    "scikit-learn==1.5.2",
+    "joblib==1.4.2",
+]
+
+[project.scripts]
+steamrecs-crawl = "steamrecs.crawler:main"
+steamrecs-db-status = "steamrecs.db_status:main"
+steamrecs-init-db = "steamrecs.init_db:main"
+steamrecs-evaluate-itemknn = "steamrecs.evaluate_itemknn:main"
+steamrecs-export-game-names = "steamrecs.export_game_names:main"
+steamrecs-train-itemknn = "steamrecs.train_itemknn:main"
+steamrecs-recommend = "steamrecs.recommend:main"
+steamrecs-user-status = "steamrecs.user_status:main"
+steamrecs-user-profile = "steamrecs.user_profile:main"
+steamrecs-web = "steamrecs.web_app:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

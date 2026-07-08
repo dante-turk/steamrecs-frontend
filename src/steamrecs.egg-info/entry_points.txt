@@ -1,0 +1,4 @@
+[console_scripts]
+steamrecs-crawl = steamrecs.crawler:main
+steamrecs-recommend = steamrecs.recommend:main
+steamrecs-train-itemknn = steamrecs.train_itemknn:main

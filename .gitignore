@@ -1,0 +1,13 @@
+.env
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+artifacts/*
+!artifacts/itemknn.joblib
+!artifacts/itemknn.user_item.npz
+!artifacts/game_names.json
+.old_steamrecs_backend/
+web_stdout.log
+web_stderr.log

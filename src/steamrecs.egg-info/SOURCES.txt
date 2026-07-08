@@ -1,0 +1,15 @@
+README.md
+pyproject.toml
+src/steamrecs/__init__.py
+src/steamrecs/config.py
+src/steamrecs/crawler.py
+src/steamrecs/db.py
+src/steamrecs/recommend.py
+src/steamrecs/steam_api.py
+src/steamrecs/train_itemknn.py
+src/steamrecs.egg-info/PKG-INFO
+src/steamrecs.egg-info/SOURCES.txt
+src/steamrecs.egg-info/dependency_links.txt
+src/steamrecs.egg-info/entry_points.txt
+src/steamrecs.egg-info/requires.txt
+src/steamrecs.egg-info/top_level.txt
