@@ -8,6 +8,10 @@ version = "0.1.0"
 description = "PostgreSQL-backed Steam friend-network crawler and recommender."
 requires-python = ">=3.11"
 dependencies = [
+]
+
+[project.optional-dependencies]
+local = [
     "python-dotenv==1.2.1",
     "requests==2.32.4",
     "psycopg[binary]==3.2.13",
@@ -24,6 +28,7 @@ steamrecs-db-status = "steamrecs.db_status:main"
 steamrecs-init-db = "steamrecs.init_db:main"
 steamrecs-evaluate-itemknn = "steamrecs.evaluate_itemknn:main"
 steamrecs-export-game-names = "steamrecs.export_game_names:main"
+steamrecs-export-item-neighbors = "steamrecs.export_item_neighbors:main"
 steamrecs-train-itemknn = "steamrecs.train_itemknn:main"
 steamrecs-recommend = "steamrecs.recommend:main"
 steamrecs-user-status = "steamrecs.user_status:main"
